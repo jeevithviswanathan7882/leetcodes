@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/STARK7882/leetcodes/tree/master/0704-binary-search) |
 | [0821-shortest-distance-to-a-character](https://github.com/STARK7882/leetcodes/tree/master/0821-shortest-distance-to-a-character) |
 | [0896-monotonic-array](https://github.com/STARK7882/leetcodes/tree/master/0896-monotonic-array) |
+| [0931-minimum-falling-path-sum](https://github.com/STARK7882/leetcodes/tree/master/0931-minimum-falling-path-sum) |
 | [1051-height-checker](https://github.com/STARK7882/leetcodes/tree/master/1051-height-checker) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/STARK7882/leetcodes/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1408-string-matching-in-an-array](https://github.com/STARK7882/leetcodes/tree/master/1408-string-matching-in-an-array) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/STARK7882/leetcodes/tree/master/0240-search-a-2d-matrix-ii) |
+| [0931-minimum-falling-path-sum](https://github.com/STARK7882/leetcodes/tree/master/0931-minimum-falling-path-sum) |
 | [1672-richest-customer-wealth](https://github.com/STARK7882/leetcodes/tree/master/1672-richest-customer-wealth) |
 ## Dynamic Programming
 |  |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/STARK7882/leetcodes/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/STARK7882/leetcodes/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/STARK7882/leetcodes/tree/master/0509-fibonacci-number) |
+| [0931-minimum-falling-path-sum](https://github.com/STARK7882/leetcodes/tree/master/0931-minimum-falling-path-sum) |
 ## Sorting
 |  |
 | ------- |
