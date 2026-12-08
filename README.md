@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/STARK7882/leetcodes/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/STARK7882/leetcodes/tree/master/0735-asteroid-collision) |
 | [0821-shortest-distance-to-a-character](https://github.com/STARK7882/leetcodes/tree/master/0821-shortest-distance-to-a-character) |
+| [0877-stone-game](https://github.com/STARK7882/leetcodes/tree/master/0877-stone-game) |
 | [0896-monotonic-array](https://github.com/STARK7882/leetcodes/tree/master/0896-monotonic-array) |
 | [0931-minimum-falling-path-sum](https://github.com/STARK7882/leetcodes/tree/master/0931-minimum-falling-path-sum) |
 | [1051-height-checker](https://github.com/STARK7882/leetcodes/tree/master/1051-height-checker) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/STARK7882/leetcodes/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/STARK7882/leetcodes/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/STARK7882/leetcodes/tree/master/0509-fibonacci-number) |
+| [0877-stone-game](https://github.com/STARK7882/leetcodes/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/STARK7882/leetcodes/tree/master/0931-minimum-falling-path-sum) |
 ## Sorting
 |  |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/STARK7882/leetcodes/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/STARK7882/leetcodes/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/STARK7882/leetcodes/tree/master/0836-rectangle-overlap) |
+| [0877-stone-game](https://github.com/STARK7882/leetcodes/tree/master/0877-stone-game) |
 | [2413-smallest-even-multiple](https://github.com/STARK7882/leetcodes/tree/master/2413-smallest-even-multiple) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/STARK7882/leetcodes/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/STARK7882/leetcodes/tree/master/3370-smallest-number-with-all-set-bits) |
@@ -279,4 +282,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/STARK7882/leetcodes/tree/master/0496-next-greater-element-i) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/STARK7882/leetcodes/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/STARK7882/leetcodes/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/STARK7882/leetcodes/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
