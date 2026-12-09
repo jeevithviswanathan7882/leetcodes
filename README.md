@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/STARK7882/leetcodes/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/STARK7882/leetcodes/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/STARK7882/leetcodes/tree/master/0500-keyboard-row) |
+| [0682-baseball-game](https://github.com/STARK7882/leetcodes/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/STARK7882/leetcodes/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/STARK7882/leetcodes/tree/master/0735-asteroid-collision) |
 | [0821-shortest-distance-to-a-character](https://github.com/STARK7882/leetcodes/tree/master/0821-shortest-distance-to-a-character) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/STARK7882/leetcodes/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/STARK7882/leetcodes/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/STARK7882/leetcodes/tree/master/0844-backspace-string-compare) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/STARK7882/leetcodes/tree/master/2154-keep-multiplying-found-values-by-two) |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/STARK7882/leetcodes/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/STARK7882/leetcodes/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/STARK7882/leetcodes/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/STARK7882/leetcodes/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/STARK7882/leetcodes/tree/master/0921-minimum-add-to-make-parentheses-valid) |
